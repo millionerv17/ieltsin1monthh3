@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Guide: Как прокачать Speaking от Band 5 до Band 9</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #fef9f3;
+            color: #333;
+            line-height: 1.7;
+            scroll-behavior: smooth;
+        }
+        
+        /* Header стили */
+        header {
+            background: linear-gradient(to right, #FF6B6B, #FF8E53);
+            color: white;
+            padding: 1.8rem 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.9rem;
+            font-weight: 800;
+        }
+        
+        .logo i {
+            color: #FFD700;
+        }
+        
+        .tg-channel {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .tg-channel:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .tg-channel i {
+            color: #0088cc;
+        }
+        
+        /* Навигация */
+        nav {
+            background-color: white;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 0.9rem 0;
+            position: sticky;
+            top: 94px;
+            z-index: 99;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        
+        .nav-links li {
+            margin: 0 5px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 600;
+            padding: 10px 18px;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+            white-space: nowrap;
+        }
+        
+        .nav-links a:hover {
+            background-color: #ffefef;
+            color: #FF6B6B;
+        }
+        
+        .nav-links a.active {
+            background-color: #FF6B6B;
+            color: white;
+        }
+        
+        /* Основной контент */
+        main {
+            padding: 2.5rem 0;
+        }
+        
+        section {
+            margin-bottom: 3.5rem;
+            scroll-margin-top: 160px;
+        }
+        
+        h1, h2, h3, h4 {
+            color: #FF6B6B;
+            margin-bottom: 1.2rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1.8rem;
+            border-bottom: 4px solid #FF8E53;
+            padding-bottom: 0.8rem;
+            display: inline-block;
+            background: linear-gradient(to right, #FF6B6B, #FF8E53);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            margin-top: 2.5rem;
+            color: #FF6B6B;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #ffeaea;
+            position: relative;
+        }
+        
+        h2:before {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 80px;
+            height: 2px;
+            background-color: #FF6B6B;
+        }
+        
+        h3 {
+            font-size: 1.6rem;
+            color: #e55c5c;
+            margin-top: 2rem;
+            padding-left: 15px;
+            border-left: 4px solid #FF8E53;
+        }
+        
+        h4 {
+            font-size: 1.3rem;
+            color: #e55c5c;
+            margin-top: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1.08rem;
+            color: #444;
+        }
+        
+        .intro {
+            font-size: 1.15rem;
+            background: linear-gradient(to right, #ffefef, #fff5f5);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2.5rem;
+            border-left: 6px solid #FF6B6B;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        /* Секции и карточки */
+        .section-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 2.2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            border-top: 5px solid #FF8E53;
+            transition: transform 0.3s ease;
+        }
+        
+        .section-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .highlight {
+            background-color: #fffde7;
+            padding: 1.8rem;
+            border-radius: 10px;
+            margin: 1.8rem 0;
+            border-left: 5px solid #FFD700;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .warning {
+            background-color: #ffebee;
+            padding: 1.8rem;
+            border-radius: 10px;
+            margin: 1.8rem 0;
+            border-left: 5px solid #f44336;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .tip {
+            background-color: #e8f5e9;
+            padding: 1.8rem;
+            border-radius: 10px;
+            margin: 1.8rem 0;
+            border-left: 5px solid #4CAF50;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .example {
+            background-color: #f3e5f5;
+            padding: 1.8rem;
+            border-radius: 10px;
+            margin: 1.8rem 0;
+            border-left: 5px solid #9C27B0;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .tip i, .warning i, .highlight i, .example i {
+            margin-right: 10px;
+        }
+        
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1.8rem;
+        }
+        
+        li {
+            margin-bottom: 0.7rem;
+            position: relative;
+        }
+        
+        ul li:before {
+            content: "•";
+            color: #FF6B6B;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        ol {
+            counter-reset: item;
+        }
+        
+        ol li {
+            counter-increment: item;
+        }
+        
+        ol li:before {
+            content: counter(item) ".";
+            color: #FF6B6B;
+            font-weight: bold;
+            display: inline-block;
+            width: 1.5em;
+            margin-left: -2.5em;
+            text-align: right;
+        }
+        
+        /* Критерии оценки */
+        .criteria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.8rem;
+            margin: 2.5rem 0;
+        }
+        
+        .criterion-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.8rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+            border-top: 5px solid;
+            transition: transform 0.3s ease;
+        }
+        
+        .criterion-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .criterion-card.fc {
+            border-top-color: #4CAF50;
+        }
+        
+        .criterion-card.lr {
+            border-top-color: #2196F3;
+        }
+        
+        .criterion-card.gra {
+            border-top-color: #FF9800;
+        }
+        
+        .criterion-card.p {
+            border-top-color: #9C27B0;
+        }
+        
+        .criterion-name {
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+            color: #333;
+        }
+        
+        /* Уровни */
+        .levels {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+        
+        .level-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .level-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .level-card.beginner {
+            border-top: 6px solid #4CAF50;
+        }
+        
+        .level-card.intermediate {
+            border-top: 6px solid #2196F3;
+        }
+        
+        .level-card.advanced {
+            border-top: 6px solid #9C27B0;
+        }
+        
+        .level-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1.5rem;
+        }
+        
+        .level-title i {
+            font-size: 2rem;
+        }
+        
+        .beginner .level-title i { color: #4CAF50; }
+        .intermediate .level-title i { color: #2196F3; }
+        .advanced .level-title i { color: #9C27B0; }
+        
+        /* Стратегии для частей */
+        .part-strategies {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+        
+        .part-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.8rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+            border-left: 5px solid #FF6B6B;
+        }
+        
+        .part-title {
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #FF6B6B;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        /* Ресурсы */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        th, td {
+            padding: 14px 18px;
+            text-align: left;
+            border: 1px solid #e0e0e0;
+        }
+        
+        th {
+            background-color: #FF6B6B;
+            color: white;
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        tr:hover {
+            background-color: #fff5f5;
+        }
+        
+        /* Чек-лист */
+        .checklist {
+            background: linear-gradient(to right, #ffefef, #fff5f5);
+            padding: 2.2rem;
+            border-radius: 12px;
+            margin: 2.5rem 0;
+            border: 2px solid #ffcdd2;
+        }
+        
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.2rem;
+            padding-bottom: 1.2rem;
+            border-bottom: 1px dashed #ffcdd2;
+        }
+        
+        .checklist-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .checklist-item i {
+            color: #4CAF50;
+            margin-right: 15px;
+            margin-top: 3px;
+            font-size: 1.2rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #FF6B6B;
+            color: white;
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .footer-logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+        
+        .footer-tg {
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 12px 25px;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .footer-tg:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            width: 100%;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+        
+        /* Иконки и декорации */
+        .icon-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: #ffefef;
+            border-radius: 50%;
+            margin-right: 10px;
+            color: #FF6B6B;
+        }
+        
+        .section-number {
+            display: inline-block;
+            background-color: #FF6B6B;
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 36px;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 992px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-links {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 5px;
+            }
+            
+            .nav-links a {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+            
+            nav {
+                top: 140px;
+            }
+            
+            section {
+                scroll-margin-top: 200px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            h3 {
+                font-size: 1.4rem;
+            }
+            
+            .section-card {
+                padding: 1.5rem;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                gap: 25px;
+                text-align: center;
+            }
+            
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .levels, .part-strategies, .criteria-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            h1 {
+                font-size: 1.9rem;
+            }
+            
+            .logo {
+                font-size: 1.6rem;
+            }
+            
+            .tg-channel {
+                padding: 8px 15px;
+                font-size: 1rem;
+            }
+            
+            .section-card {
+                padding: 1.2rem;
+            }
+        }
+        
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: #FF6B6B;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            z-index: 90;
+            border: none;
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: #e55c5c;
+            transform: translateY(-5px);
+        }
+        
+        /* Примеры ответов */
+        .response-example {
+            background-color: #f8f9fa;
+            border-left: 4px solid #2196F3;
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+        
+        .response-example strong {
+            color: #2196F3;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-microphone-alt"></i>
+                    <span>IELTS Speaking Guide</span>
+                </div>
+                <div class="tg-channel">
+                    <i class="fab fa-telegram"></i>
+                    <span>ielts_in1month</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Главная</a></li>
+                <li><a href="#criteria">Критерии оценки</a></li>
+                <li><a href="#levels">Уровни подготовки</a></li>
+                <li><a href="#strategies">Стратегии</a></li>
+                <li><a href="#resources">Ресурсы</a></li>
+                <li><a href="#checklist">Чек-лист</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Главная секция -->
+        <section id="home">
+            <h1>🗣️ ГАЙД: Как прокачать IELTS Speaking от Band 5 до Band 9 (и перестать бояться)</h1>
+            
+            <div class="intro">
+                <p><strong>Для кого:</strong> Для тех, кто боится говорить, думает на русском, молчит больше, чем говорит, или застрял на "потолке" 6.5.</p>
+                <p><strong>Цель:</strong> Научить вас структурировать речь, импровизировать и говорить как человек, а не как учебник.</p>
+                
+                <div class="tip" style="margin-top: 1.5rem;">
+                    <i class="fas fa-lightbulb"></i>
+                    <strong>Совет:</strong> Используйте навигацию выше для быстрого перехода к нужному разделу. Все материалы на одной странице для вашего удобства!
+                </div>
+            </div>
+            
+            <div class="warning">
+                <i class="fas fa-exclamation-circle"></i>
+                <strong>Важно:</strong> Не забывайте подписываться на наш Telegram-канал <strong>@ielts_in1month</strong> для получения дополнительных материалов, советов и регулярных обновлений по подготовке к IELTS Speaking!
+            </div>
+            
+            <div class="highlight">
+                <i class="fas fa-bullhorn"></i>
+                <strong>Самая важная мысль:</strong> IELTS Speaking — это не проверка знаний, а демонастрация коммуникативных навыков. Ваша задача — показать, что вы можете ясно, интересно и грамотно выражать мысли на английском.
+            </div>
+        </section>
+        
+        <!-- Критерии оценки -->
+        <section id="criteria">
+            <div class="section-card">
+                <h2><span class="section-number">1</span> Понимание формата и КРИТЕРИЕВ (это не школа!)</h2>
+                <p>Экзаменатор оценивает вас по 4 критериям. Работайте над каждым!</p>
+                
+                <div class="criteria-grid">
+                    <div class="criterion-card fc">
+                        <div class="criterion-name">FC (Fluency & Coherence)</div>
+                        <p><strong>Беглость и связность:</strong></p>
+                        <ul>
+                            <li><strong>Fluency:</strong> Говорите без долгих пауз (>3-5 секунд), естественно, плавно.</li>
+                            <li><strong>Coherence:</strong> Ваша речь логична, идеи связаны. Используйте связки (Well, Actually, On top of that...).</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="criterion-card lr">
+                        <div class="criterion-name">LR (Lexical Resource)</div>
+                        <p><strong>Словарный запас:</strong></p>
+                        <ul>
+                            <li>Используете разнообразную лексику, синонимы.</li>
+                            <li>Идиомы и фразовые глаголы — ваш козырь, но только если используете их КОРРЕКТНО и к месту. Не "впихивайте" их насильно.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="criterion-card gra">
+                        <div class="criterion-name">GRA (Grammatical Range & Accuracy)</div>
+                        <p><strong>Грамматика:</strong></p>
+                        <ul>
+                            <li><strong>Range:</strong> Покажите разные структуры: простые/сложные предложения, условные (If I had...), разные времена, пассивный залог.</li>
+                            <li><strong>Accuracy:</strong> Минимум ошибок. Лучше простая грамматика без ошибок, чем сложная с кучей "косяков".</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="criterion-card p">
+                        <div class="criterion-name">P (Pronunciation)</div>
+                        <p><strong>Произношение:</strong></p>
+                        <ul>
+                            <li>Не акцент, а ясность! Вас должны понимать.</li>
+                            <li>Ударение в словах (PHOtograph vs phoTOgrapher), интонация (вопрос/утверждение), связная речь (linking sounds: "this_appartment").</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tip">
+                    <i class="fas fa-balance-scale"></i>
+                    <strong>Важно:</strong> Все 4 критерия равны по важности! Нельзя получить высокий балл, если вы идеально произносите слова, но говорите с большими паузами или с грамматическими ошибками.
+                </div>
+            </div>
+        </section>
+        
+        <!-- Уровни подготовки -->
+        <section id="levels">
+            <div class="section-card">
+                <h2><span class="section-number">2</span> План прокачки для каждого уровня</h2>
+                
+                <div class="levels">
+                    <div class="level-card beginner">
+                        <div class="level-title">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Уровень: Средний (Target: Band 6.0-6.5)</h3>
+                        </div>
+                        <p><strong>Фокус:</strong> Перестать бояться, начать говорить больше и четче.</p>
+                        
+                        <ol>
+                            <li><strong>Говорите ВСЛУХ каждый день.</strong> Хотя бы 10 минут. Описывайте картинку за окном, свой день, планы. Без этой привычки — прогресса не будет.</li>
+                            <li><strong>Готовьте шаблоны для Part 1.</strong> Это ваша "разминка".</li>
+                            <li><strong>Для Part 2 используйте метод "Bullet Points".</strong> Каждый пункт в карточке = 1-2 предложения. Растяните ответ до 1.5-2 минут.</li>
+                            <li><strong>Учите "слова-заполнители" (fillers),</strong> чтобы избежать молчания: Well, you know, Actually, I mean, Let me think...</li>
+                            <li><strong>Записывайте себя на диктофон.</strong> Это больно, но необходимо. Вы услышите свои паузы и ошибки.</li>
+                        </ol>
+                        
+                        <div class="example">
+                            <i class="fas fa-comment-dots"></i>
+                            <strong>Пример ответа Part 1:</strong><br>
+                            <strong>Q:</strong> Do you like cooking?<br>
+                            <strong>A:</strong> Yes, definitely! I'm quite fond of it, especially when I have time on weekends. I find it really relaxing.
+                        </div>
+                    </div>
+                    
+                    <div class="level-card intermediate">
+                        <div class="level-title">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Уровень: Выше среднего (Target: Band 7.0-7.5)</h3>
+                        </div>
+                        <p><strong>Фокус:</strong> Углубить ответы, добавить "изюминку", улучшить связность.</p>
+                        
+                        <ol>
+                            <li><strong>Усложняйте ответы в Part 1.</strong> Добавляйте контрасты, короткие истории.</li>
+                            <li><strong>Для Part 2 создавайте не шаблон, а гибкий "каркас" (framework).</strong></li>
+                            <li><strong>В Part 3 перестаньте искать "правильный ответ".</strong> Экзаменатор проверяет, как вы рассуждаете. Используйте структуры:
+                                <ul>
+                                    <li>С одной стороны... с другой (On the one hand... on the other hand...)</li>
+                                    <li>Это зависит от... (It really depends on... For example...)</li>
+                                </ul>
+                            </li>
+                            <li><strong>Учите "скучные" слова парами синонимов:</strong>
+                                <ul>
+                                    <li>important → crucial, vital, significant</li>
+                                    <li>good → beneficial, valuable, superb</li>
+                                </ul>
+                            </li>
+                            <li><strong>Работайте над интонацией.</strong> Делайте акцент на ключевых словах. Слушайте подкасты и повторяйте за спикерами.</li>
+                        </ol>
+                        
+                        <div class="example">
+                            <i class="fas fa-comment-dots"></i>
+                            <strong>Пример ответа Part 1:</strong><br>
+                            <strong>Q:</strong> Do you prefer mornings or evenings?<br>
+                            <strong>A:</strong> I'm definitely a night owl... although I must admit, nothing beats a peaceful sunrise with a cup of coffee on vacation.
+                        </div>
+                    </div>
+                    
+                    <div class="level-card advanced">
+                        <div class="level-title">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Уровень: Продвинутый (Target: Band 8.0-9.0)</h3>
+                        </div>
+                        <p><strong>Фокус:</strong> Естественность, тонкие нюансы, безупречная подача.</p>
+                        
+                        <ol>
+                            <li><strong>Говорите как в жизни, а не как на экзамене.</strong> Добавляйте личные истории, шутки (если уместно), эмоции.</li>
+                            <li><strong>Используйте сложные грамматические конструкции не для галочки, а для точности:</strong>
+                                <ul>
+                                    <li>Условные 3 типа: "If I had known, I would have acted differently."</li>
+                                    <li>Инверсия: "Not only does it save time, but it also reduces costs."</li>
+                                </ul>
+                            </li>
+                            <li><strong>В Part 3 показывайте глубину анализа:</strong>
+                                <ul>
+                                    <li>Рассмотрите вопрос с разных сторон (экономика, общество, психология).</li>
+                                    <li>Приводите гипотетические примеры: "Let's imagine a scenario where..."</li>
+                                </ul>
+                            </li>
+                            <li><strong>Используйте идиомы и фразовые глаголы ТОЧНО и К МЕСТУ:</strong> "It was a blessing in disguise", "to weigh up the pros and cons".</li>
+                            <li><strong>Работайте над "связной речью" (connected speech):</strong> Слова должны "перетекать" друг в друга: "I_went_out_of the_apartment."</li>
+                        </ol>
+                    </div>
+                </div>
+                
+                <div class="tip">
+                    <i class="fas fa-chart-line"></i>
+                    <strong>Совет:</strong> Честно оцените свой текущий уровень и следуйте рекомендациям для него. Переходите к следующему уровню только после уверенного освоения текущего.
+                </div>
+            </div>
+        </section>
+        
+        <!-- Стратегии для частей -->
+        <section id="strategies">
+            <div class="section-card">
+                <h2><span class="section-number">3</span> Стратегии для каждой части</h2>
+                
+                <div class="part-strategies">
+                    <div class="part-card">
+                        <div class="part-title">
+                            <i class="fas fa-handshake"></i>
+                            Part 1 (Знакомство и простые темы, 4-5 мин)
+                        </div>
+                        <p><strong>Цель:</strong> Расслабиться и показать, что вы можете говорить свободно.</p>
+                        
+                        <h4>Правило 3-х S: Short, Sweet, Simple.</h4>
+                        <ul>
+                            <li>Отвечайте 2-3 предложениями. Не монолог, не одно слово.</li>
+                            <li>Всегда добавляйте причину или короткий пример.</li>
+                        </ul>
+                        
+                        <div class="response-example">
+                            <strong>Q:</strong> Do you work or study?<br>
+                            <strong>A:</strong> I'm currently working as a project manager at a tech company. I've been in this role for about three years now, and I really enjoy the dynamic environment.
+                        </div>
+                    </div>
+                    
+                    <div class="part-card">
+                        <div class="part-title">
+                            <i class="fas fa-user-circle"></i>
+                            Part 2 (Монолог, 3-4 мин)
+                        </div>
+                        <p><strong>У вас есть 1 минута на подготовку. ИСПОЛЬЗУЙТЕ ЕЁ!</strong></p>
+                        
+                        <ul>
+                            <li>Набросайте ключевые слова/идеи для КАЖДОГО пункта в карточке. Не пишите полные предложения.</li>
+                            <li>Структура "Past-Present-Future" или "Description-Story-Feeling" помогает организовать речь.</li>
+                            <li>Говорите 1.5-2 минуты. Экзаменатор остановит вас. Если говорите меньше — теряете баллы за беглость.</li>
+                        </ul>
+                        
+                        <div class="tip" style="margin: 1rem 0; padding: 1rem;">
+                            <i class="fas fa-clock"></i>
+                            <strong>Метод "Bullet Points":</strong><br>
+                            "Кто?" → "Это мой друг Алекс. Я познакомился с ним..."<br>
+                            "Что сделали?" → "Мы решили отправиться в поход..."
+                        </div>
+                    </div>
+                    
+                    <div class="part-card">
+                        <div class="part-title">
+                            <i class="fas fa-comments"></i>
+                            Part 3 (Обсуждение, 4-5 мин)
+                        </div>
+                        <p><strong>Цель:</strong> Показать, что вы можете рассуждать на абстрактные темы.</p>
+                        
+                        <ul>
+                            <li>Здесь нет "вашего мнения" — есть ваша способность его аргументировать.</li>
+                            <li>Используйте "буферные" фразы, чтобы выиграть время на раздумье:
+                                <ul>
+                                    <li>That's an interesting question...</li>
+                                    <li>I've never really thought about it, but I suppose...</li>
+                                </ul>
+                            </li>
+                            <li>Не бойтесь сказать "I don't know". Но сделайте это умно:
+                                <ul>
+                                    <li>"I'm not really an expert in this field, but from a layperson's perspective, I'd guess that..."</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="highlight">
+                    <i class="fas fa-users"></i>
+                    <strong>Ключевой момент:</strong> Установите зрительный контакт, улыбайтесь и ведите себя естественно. Это тест по общению, а не по актерскому мастерству, но уверенность и открытость помогут вам получить более высокий балл.
+                </div>
+            </div>
+        </section>
+        
+        <!-- Ресурсы -->
+        <section id="resources">
+            <div class="section-card">
+                <h2><span class="section-number">4</span> Практические инструменты и ресурсы</h2>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ресурс/Инструмент</th>
+                            <th>Для чего</th>
+                            <th>Как использовать</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Диктофон на телефоне</strong></td>
+                            <td>Анализ своей речи</td>
+                            <td>Записывайте ответы на Part 2. Слушайте и ищите: паузы, ошибки, повтор слов.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Таймер</strong></td>
+                            <td>Контроль времени</td>
+                            <td>Тренируйте Part 2: 1 мин на подготовку, 2 мин на речь.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Список типичных тем IELTS</strong> (Hobbies, Work, Environment, Education)</td>
+                            <td>Подготовка идей</td>
+                            <td>Проговаривайте вслух ответы на 2-3 темы в день.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Сайт: IELTS Liz (Speaking Section)</strong></td>
+                            <td>Примеры ответов</td>
+                            <td>Смотрите видео с ответами высокого уровня.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Канал на YouTube: "IELTS Speaking with Keith"</strong></td>
+                            <td>Образцы, разборы</td>
+                            <td>Очень полезные разборы ответов и советы от преподавателя.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Приложение: ELSA Speak</strong></td>
+                            <td>Постановка произношения</td>
+                            <td>Тренирует конкретные звуки и интонацию.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Партнер для практики</strong></td>
+                            <td>Имитация экзамена</td>
+                            <td>Лучший способ. Можно найти в телеграм-чатах по IELTS.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Сайт: "Describe a photo"</strong> (генерирует рандомные картинки)</td>
+                            <td>Для импровизации</td>
+                            <td>Описывайте картинку вслух 1-2 минуты без подготовки.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="tip">
+                    <i class="fas fa-filter"></i>
+                    <strong>Совет:</strong> Не пытайтесь использовать все ресурсы сразу. Выберите 2-3 основных и работайте с ними систематически. Качество практики важнее количества ресурсов!
+                </div>
+                
+                <div class="warning">
+                    <i class="fab fa-telegram"></i>
+                    <strong>Не забудьте:</strong> Подписывайтесь на <strong>@ielts_in1month</strong> в Telegram! Там мы регулярно публикуем дополнительные материалы, полезные фразы для Speaking и советы по подготовке.
+                </div>
+            </div>
+        </section>
+        
+        <!-- Чек-лист -->
+        <section id="checklist">
+            <div class="section-card">
+                <h2><span class="section-number">5</span> Итог: Чек-лист для успеха</h2>
+                
+                <h3>За день до экзамена:</h3>
+                <div class="checklist">
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>Проговорил вслух ответы на 5-10 популярных тем из Part 1.</div>
+                    </div>
+                    
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>Продумал несколько историй для Part 2 (о человеке, месте, событии, подарке).</div>
+                    </div>
+                    
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>Повторил связки для Part 3 (On the one hand..., It could be argued that...).</div>
+                    </div>
+                </div>
+                
+                <h3>На экзамене:</h3>
+                <div class="checklist">
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>Улыбнулся, установил зрительный контакт. (Это тест по общению!).</div>
+                    </div>
+                    
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>В Part 1: Отвечаю развернуто, но без занудства (2-3 предложения).</div>
+                    </div>
+                    
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>В Part 2: Использовал минуту для плана, говорю по плану, слежу за временем.</div>
+                    </div>
+                    
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>В Part 3: Не молчу. Если вопрос сложный, использую буферную фразу и начинаю рассуждать.</div>
+                    </div>
+                    
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>Говорю четко, не спешу. Делаю логические паузы, а не паузы-заикания.</div>
+                    </div>
+                    
+                    <div class="checklist-item">
+                        <i class="fas fa-check-circle"></i>
+                        <div>Не исправляю каждую мелкую ошибку. Лучше говорить дальше плавно.</div>
+                    </div>
+                </div>
+                
+                <div class="highlight">
+                    <i class="fas fa-rocket"></i>
+                    <strong>Удачи! Твоя речь — твоя сила 💪🎤</strong>
+                </div>
+                
+                <div class="tip">
+                    <i class="fas fa-calendar-alt"></i>
+                    <strong>P.S.</strong> Регулярность — ключ к успеху в Speaking. Говорите на английском каждый день, даже если это всего 10 минут. Через месяц вы заметите огромную разницу!
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-microphone-alt"></i> IELTS Speaking Guide
+                </div>
+                <div class="footer-tg">
+                    <i class="fab fa-telegram"></i>
+                    <span>Подписывайтесь: @ielts_in1month</span>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 IELTS Speaking Guide. Все права защищены. Материалы подготовлены для канала @ielts_in1month
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <script>
+        // Навигация
+        document.addEventListener('DOMContentLoaded', function() {
+            // Получаем все ссылки навигации
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            // Обработчик клика по ссылкам навигации
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Удаляем активный класс у всех ссылок
+                    navLinks.forEach(item => item.classList.remove('active'));
+                    
+                    // Добавляем активный класс текущей ссылке
+                    this.classList.add('active');
+                    
+                    // Получаем ID целевого раздела
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    
+                    // Плавная прокрутка к разделу
+                    if (targetSection) {
+                        window.scrollTo({
+                            top: targetSection.offsetTop - 150,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Back to top button
+            const backToTopButton = document.getElementById('backToTop');
+            
+            // Показать/скрыть кнопку при прокрутке
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            });
+            
+            // Обработчик клика по кнопке "Наверх"
+            backToTopButton.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+                
+                // Обновить активную ссылку в навигации
+                navLinks.forEach(item => item.classList.remove('active'));
+                document.querySelector('.nav-links a[href="#home"]').classList.add('active');
+            });
+            
+            // Обновление активной ссылки при прокрутке
+            window.addEventListener('scroll', function() {
+                let current = '';
+                const sections = document.querySelectorAll('section');
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (pageYOffset >= sectionTop - 200) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+            
+            // Добавляем стили для упоминаний Telegram-канала
+            const tgMentions = document.querySelectorAll('.warning strong, .tip strong');
+            tgMentions.forEach(el => {
+                if (el.textContent.includes('@ielts_in1month') || el.textContent.includes('ielts_in1month')) {
+                    el.style.color = '#0088cc';
+                    el.style.backgroundColor = 'rgba(0, 136, 204, 0.1)';
+                    el.style.padding = '3px 8px';
+                    el.style.borderRadius = '4px';
+                    el.style.margin = '0 2px';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
